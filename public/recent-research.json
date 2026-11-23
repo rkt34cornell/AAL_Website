@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T21:23:01.660Z",
+  "updatedAt": "2026-11-23T23:00:19.010Z",
   "items": [
     {
       "id": "https://openalex.org/W7225718308",
@@ -24,14 +24,6 @@
       "year": 2026,
       "url": "https://doi.org/10.2514/6.2026-4649.c1",
       "publicationDate": "2026-06-08"
-    },
-    {
-      "id": "https://openalex.org/W7163588050",
-      "title": "WITHDRAWN: Destructive Counter-UAS Methods and Novel Autonomous Drone Response",
-      "venue": "AIAA AVIATION Forum",
-      "year": 2026,
-      "url": "https://doi.org/10.2514/6.2026-4649",
-      "publicationDate": "2026-06-04"
     },
     {
       "id": "https://openalex.org/W7154284521",
@@ -120,14 +112,6 @@
       "year": 2025,
       "url": "https://doi.org/10.48550/arxiv.2512.17054",
       "publicationDate": "2025-12-18"
-    },
-    {
-      "id": "https://openalex.org/W7118299873",
-      "title": "Learning realistic lip motions for humanoid face robots",
-      "venue": "DRYAD",
-      "year": 2025,
-      "url": "https://doi.org/10.5061/dryad.j6q573nrc",
-      "publicationDate": "2025-12-03"
     },
     {
       "id": "https://openalex.org/W7133347056",
@@ -247,14 +231,6 @@
       "venue": "AIAA SciTech Forum",
       "year": 2025,
       "url": "https://doi.org/10.2514/6.2025-1604",
-      "publicationDate": "2025-01-03"
-    },
-    {
-      "id": "https://openalex.org/W4407415382",
-      "title": "Withdrawn: QuickSAT/SHERLOCK, an AI Architecture for Vehicle Health Management, Fault Detection and Fault Management",
-      "venue": "AIAA SciTech Forum",
-      "year": 2025,
-      "url": "https://doi.org/10.2514/6.2025-2271",
       "publicationDate": "2025-01-03"
     },
     {
@@ -527,7 +503,7 @@
       "venue": "Lecture notes in computer science",
       "year": 2023,
       "url": "https://doi.org/10.1007/978-3-031-31268-7_18",
-      "publicationDate": "2023-04-30"
+      "publicationDate": "2023-05-01"
     },
     {
       "id": "https://openalex.org/W4381163475",
@@ -735,7 +711,7 @@
       "venue": "",
       "year": 2021,
       "url": "https://doi.org/10.1093/oso/9780197526545.001.0001",
-      "publicationDate": "2021-11-17"
+      "publicationDate": "2021-11-18"
     },
     {
       "id": "https://openalex.org/W3212064092",
@@ -842,14 +818,6 @@
       "publicationDate": "2020-02-13"
     },
     {
-      "id": "https://openalex.org/W3005399509",
-      "title": "Assuring Automotive Data and Software Integrity Employing Distributed Hash Tables and Blockchain",
-      "venue": "arXiv (Cornell University)",
-      "year": 2020,
-      "url": "https://arxiv.org/abs/2002.02780",
-      "publicationDate": "2020-02-07"
-    },
-    {
       "id": "https://openalex.org/W3048497587",
       "title": "A Non-Hohmann Method for Orbital Element Database Pre-Processing",
       "venue": "Digital Commons - USU (Utah State University)",
@@ -874,12 +842,12 @@
       "publicationDate": "2019-08-01"
     },
     {
-      "id": "https://openalex.org/W2966254956",
-      "title": "An IoT Integrity-First Communication Protocol via an Ethereum Blockchain Light Client",
-      "venue": "",
+      "id": "https://openalex.org/W2981791110",
+      "title": "Cyber Physical IoT Device Management Using a Lightweight Agent",
+      "venue": "IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)",
       "year": 2019,
-      "url": "https://doi.org/10.1109/serp4iot.2019.00016",
-      "publicationDate": "2019-05-01"
+      "url": "https://doi.org/10.2139/ssrn.3956752",
+      "publicationDate": "2019-07-01"
     },
     {
       "id": "https://openalex.org/W2939441294",
@@ -887,7 +855,15 @@
       "venue": "IEEE International Conference on Omni-layer Intelligent Systems (COINS)",
       "year": 2019,
       "url": "https://doi.org/10.1145/3312614.3312615",
-      "publicationDate": "2019-04-08"
+      "publicationDate": "2019-05-05"
+    },
+    {
+      "id": "https://openalex.org/W2966254956",
+      "title": "An IoT Integrity-First Communication Protocol via an Ethereum Blockchain Light Client",
+      "venue": "",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/serp4iot.2019.00016",
+      "publicationDate": "2019-05-01"
     },
     {
       "id": "https://openalex.org/W2918358662",
@@ -903,22 +879,6 @@
       "venue": "Hawaii International Conference on System Sciences (HICSS)",
       "year": 2019,
       "url": "https://doi.org/10.24251/hicss.2019.911",
-      "publicationDate": "2019-01-01"
-    },
-    {
-      "id": "https://openalex.org/W2981791110",
-      "title": "Cyber Physical IoT Device Management Using a Lightweight Agent",
-      "venue": "IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)",
-      "year": 2019,
-      "url": "https://doi.org/10.2139/ssrn.3956752",
-      "publicationDate": "2019-01-01"
-    },
-    {
-      "id": "https://openalex.org/W3184415969",
-      "title": "ブロックチェーン駆動ボットネットワクチンにより可能となったニューロメッシュIoTセキュリティ【JST・京大機械翻訳】",
-      "venue": "ACM Proceedings",
-      "year": 2019,
-      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202002252151336460",
       "publicationDate": "2019-01-01"
     },
     {
