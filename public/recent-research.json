@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-23T23:00:19.010Z",
+  "updatedAt": "2026-12-01T00:34:01.615Z",
   "items": [
+    {
+      "id": "https://openalex.org/W7236665222",
+      "title": "Communications-free Collective Intelligence Via Allocentric Belief",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.24858",
+      "publicationDate": "2026-11-18"
+    },
     {
       "id": "https://openalex.org/W7225718308",
       "title": "tells results seed 1",
@@ -84,7 +92,7 @@
     {
       "id": "https://openalex.org/W7119087140",
       "title": "Out-of-Band Power Side-Channel Detection for Semiconductor Supply Chain Integrity at Scale",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2026,
       "url": "https://doi.org/10.48550/arxiv.2601.01054",
       "publicationDate": "2026-01-03"
@@ -108,7 +116,7 @@
     {
       "id": "https://openalex.org/W7116986016",
       "title": "When to compute in space",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2025,
       "url": "https://doi.org/10.48550/arxiv.2512.17054",
       "publicationDate": "2025-12-18"
@@ -172,7 +180,7 @@
     {
       "id": "https://openalex.org/W4416125124",
       "title": "I Can Hear You Coming: RF Sensing for Uncooperative Satellite Evasion",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2025,
       "url": "https://doi.org/10.48550/arxiv.2504.03983",
       "publicationDate": "2025-04-04"
@@ -348,7 +356,7 @@
     {
       "id": "https://openalex.org/W4396986585",
       "title": "Adversarial Machine Learning Threats to Spacecraft",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2024,
       "url": "https://doi.org/10.48550/arxiv.2405.08834",
       "publicationDate": "2024-05-14"
@@ -700,7 +708,7 @@
     {
       "id": "https://openalex.org/W4225853495",
       "title": "Cyberphysical Sequencing for Distributed Asset Management with Broad Traceability",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2021,
       "url": "https://doi.org/10.48550/arxiv.2112.02079",
       "publicationDate": "2021-12-01"
@@ -772,7 +780,7 @@
     {
       "id": "https://openalex.org/W3185358349",
       "title": "Cyber Crossroads: A Global Research Collaborative on Cyber Risk Governance",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2021,
       "url": "https://doi.org/10.13140/rg.2.2.23475.55843",
       "publicationDate": "2021-01-01"
@@ -812,7 +820,7 @@
     {
       "id": "https://openalex.org/W3007911300",
       "title": "Death by AI: Where Assured Autonomy in Smart Cities Meets the End-to-End Argument",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2020,
       "url": "https://doi.org/10.48550/arxiv.2002.11625",
       "publicationDate": "2020-02-13"
