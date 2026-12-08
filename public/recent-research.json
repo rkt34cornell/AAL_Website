@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:34:01.615Z",
+  "updatedAt": "2026-12-08T00:55:45.605Z",
   "items": [
     {
       "id": "https://openalex.org/W7236665222",
@@ -44,7 +44,7 @@
     {
       "id": "https://openalex.org/W7134245007",
       "title": "Situational Awareness for Proactive Rerouting: Enhancing Resilience in Submarine Communication Cables",
-      "venue": "Journal on Baltic Security./Journal on Baltic security",
+      "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
       "year": 2026,
       "url": "https://doi.org/10.57767/jobs_2026_003",
       "publicationDate": "2026-03-03"
@@ -111,6 +111,14 @@
       "venue": "IEEE Transactions on Aerospace and Electronic Systems",
       "year": 2026,
       "url": "https://doi.org/10.1109/taes.2026.3741809",
+      "publicationDate": "2026-01-01"
+    },
+    {
+      "id": "https://openalex.org/W7242372265",
+      "title": "Mission Aware Cyber Safe Mode for Spacecraft",
+      "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/taes.2026.3759930",
       "publicationDate": "2026-01-01"
     },
     {
@@ -450,12 +458,12 @@
       "publicationDate": "2023-10-17"
     },
     {
-      "id": "https://openalex.org/W4386190972",
+      "id": "https://openalex.org/W7241705513",
       "title": "The importance of cybersecurity frameworks to regulate emergent AI technologies for space applications",
-      "venue": "Journal of Space Safety Engineering",
+      "venue": "Istanbul University - AVESIS",
       "year": 2023,
-      "url": "https://doi.org/10.1016/j.jsse.2023.08.002",
-      "publicationDate": "2023-08-26"
+      "url": "https://avesis.istanbul.edu.tr/publication/details/eaa56954-7e5a-4984-bf56-efa131902ccd/oai",
+      "publicationDate": "2023-10-10"
     },
     {
       "id": "https://openalex.org/W4385730095",
@@ -698,11 +706,11 @@
       "publicationDate": "2022-01-01"
     },
     {
-      "id": "https://openalex.org/W4393199208",
-      "title": "“AI systems to ensure cyber security in space”",
-      "venue": "HAL",
+      "id": "https://openalex.org/W7241934210",
+      "title": "“Understanding Space Vulnerabilities: Developing Technical and Legal Frameworks for AI and Cybersecurity in Space”",
+      "venue": "Istanbul University - AVESIS",
       "year": 2022,
-      "url": "https://hal.science/hal-04318104",
+      "url": "https://avesis.istanbul.edu.tr/publication/details/30e9366e-7d7f-4b35-9ee1-7dc038dd55ab/oai",
       "publicationDate": "2022-01-01"
     },
     {
@@ -826,6 +834,14 @@
       "publicationDate": "2020-02-13"
     },
     {
+      "id": "https://openalex.org/W4246358007",
+      "title": "Constraint tree analysis: anticipating risk to policy implementation",
+      "venue": "International Journal of Technology Policy and Management",
+      "year": 2020,
+      "url": "https://doi.org/10.1504/ijtpm.2020.108749",
+      "publicationDate": "2020-01-01"
+    },
+    {
       "id": "https://openalex.org/W3048497587",
       "title": "A Non-Hohmann Method for Orbital Element Database Pre-Processing",
       "venue": "Digital Commons - USU (Utah State University)",
@@ -854,7 +870,7 @@
       "title": "Cyber Physical IoT Device Management Using a Lightweight Agent",
       "venue": "IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)",
       "year": 2019,
-      "url": "https://doi.org/10.2139/ssrn.3956752",
+      "url": "https://doi.org/10.1109/ithings/greencom/cpscom/smartdata.2019.00176",
       "publicationDate": "2019-07-01"
     },
     {
@@ -936,14 +952,6 @@
       "year": 2017,
       "url": "https://arts.units.it/bitstream/11368/2928153/1/2017_poster%20EGU_EGU2017-16122-1.pdf",
       "publicationDate": "2017-04-01"
-    },
-    {
-      "id": "https://openalex.org/W4246358007",
-      "title": "Constraint Tree Analysis: A Method to Evaluate Threats to Technology Policy Goals",
-      "venue": "International Journal of Technology Policy and Management",
-      "year": 2017,
-      "url": "https://doi.org/10.1504/ijtpm.2020.108749",
-      "publicationDate": "2017-01-01"
     },
     {
       "id": "https://openalex.org/W2190447243",
