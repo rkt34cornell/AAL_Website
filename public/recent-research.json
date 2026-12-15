@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:55:45.605Z",
+  "updatedAt": "2026-12-15T09:03:46.709Z",
   "items": [
     {
       "id": "https://openalex.org/W7236665222",
@@ -44,7 +44,7 @@
     {
       "id": "https://openalex.org/W7134245007",
       "title": "Situational Awareness for Proactive Rerouting: Enhancing Resilience in Submarine Communication Cables",
-      "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+      "venue": "Försvarshögskolans publikationsdatabas",
       "year": 2026,
       "url": "https://doi.org/10.57767/jobs_2026_003",
       "publicationDate": "2026-03-03"
@@ -122,14 +122,6 @@
       "publicationDate": "2026-01-01"
     },
     {
-      "id": "https://openalex.org/W7116986016",
-      "title": "When to compute in space",
-      "venue": "arXiv",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arxiv.2512.17054",
-      "publicationDate": "2025-12-18"
-    },
-    {
       "id": "https://openalex.org/W7133347056",
       "title": "Space-Based Fog Computing Across LEO and MEO Constellations for On-Orbit Hypersonic Detection and Space Domain Awareness",
       "venue": "IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)",
@@ -184,14 +176,6 @@
       "year": 2025,
       "url": "https://doi.org/10.2514/1.i011583",
       "publicationDate": "2025-04-19"
-    },
-    {
-      "id": "https://openalex.org/W4416125124",
-      "title": "I Can Hear You Coming: RF Sensing for Uncooperative Satellite Evasion",
-      "venue": "arXiv",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arxiv.2504.03983",
-      "publicationDate": "2025-04-04"
     },
     {
       "id": "https://openalex.org/W4412405210",
