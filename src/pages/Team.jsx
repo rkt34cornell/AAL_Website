@@ -1054,7 +1054,7 @@ const Team = () => {
           G. Luke Flores
         </Typography>
         <Typography color="white" className="font-medium flex justify-items-start gap-2 sm:gap-5 text-dimWhite">
-          High School Student
+          Undergraduate Student
           <Tooltip content="LinkedIn">
             <Typography as="a" href="https://www.linkedin.com/in/g-luke-flores-87ab013a7/" target="_blank">
               <FontAwesomeIcon icon={faLinkedin} />
@@ -1077,7 +1077,7 @@ const Team = () => {
     <div className={selectedIndex == 18 ? "block" : "hidden"}>
       <CardFooter className="pt-0">
         <Typography color="white" className="text-start text-dimWhite">
-          G. Luke Flores is a sophomore at IHS with research interests in semiconductor manufacturing and cybersecurity. At the Aerospace ADVERSARY Laboratory, Luke serves as a hardware technician and researcher, with expertise in operating side-channel exploitation and voltage fault injection platforms. His research explores the cyber-physical impacts of electromagnetic attacks on aerospace components. Luke's technical manuscripts on automating semiconductor supply chain security screening with machine learning have been profiled in leading semiconductor industry publications. He has provided technical guidance to the Amazon Web Services (AWS) System-on-a-Chip (SoC) Security Team based on his research.
+          G. Luke Flores is an undergraduate student pursuing a B.S. in Mechanical Engineering at Cornell University (Class of 2031), with research interests in semiconductor manufacturing and cybersecurity. At the Aerospace ADVERSARY Laboratory, Luke serves as a hardware technician and researcher, with expertise in operating side-channel exploitation and voltage fault injection platforms. His research explores the cyber-physical impacts of electromagnetic attacks on aerospace components. Luke's technical manuscripts on automating semiconductor supply chain security screening with machine learning have been profiled in leading semiconductor industry publications. He has provided technical guidance to the Amazon Web Services (AWS) System-on-a-Chip (SoC) Security Team based on his research.
         </Typography>
       </CardFooter>
     </div>
