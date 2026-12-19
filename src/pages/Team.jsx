@@ -5,7 +5,6 @@ import { Navbar, Footer, Bingo } from "../components";
 import greg from "../assets/gregory-falco22.png";
 import aidanHeadshot from "../assets/aidan-mulvey.jpg";
 import salHeadshot from "../assets/sal-ciminello.jpg";
-import jackeyHeadshot from "../assets/jackey-kong.jpeg";
 import katherineHeadshot from "../assets/katherine-winton.jpg";
 import madisonHeadshot from "../assets/madison-schaaff.jpeg";
 const cameron = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1697328844/100cam_q3bfyt.png"
@@ -15,7 +14,6 @@ const john = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1767897119/john
 const arjun = "https://res.cloudinary.com/dlxh3nrry/image/upload/c_crop,ar_1:1/v1771899114/IMG_5988_-_Arjun_Mulchandani_vzb0js";
 const sal = salHeadshot;
 const gabrielle = "https://res.cloudinary.com/dlxh3nrry/image/upload/c_crop,ar_1:1/v1771962811/Screen_Shot_2026-02-24_at_2.50.53_PM_xxclot";
-const jackey = jackeyHeadshot;
 const aidan = aidanHeadshot;
 const katherine = katherineHeadshot;
 const luke = "https://res.cloudinary.com/dlxh3nrry/image/upload/c_crop,ar_1:1/v1771973583/croppedgus_ezsash";
@@ -25,11 +23,11 @@ const laurence = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1729271625/
 const daniel = "/team/daniel-akinwale.jpg";
 const anubhav = "/team/anubhav-nigam.jpg";
 const nadia = "/team/nadia-scharfstein.jpg";
+const verena = "/team/verena-gonzalez.jpg";
 
 
 const aalaudio = ""
 
-import {
 const alumni = [
   {
     name: "Nathaniel Gordon",
@@ -42,6 +40,16 @@ const alumni = [
       email: "ngordon9@jhu.edu",
     },
     bio: "Nathaniel G. Gordon received his B.S. in computer engineering and computer science from Northeastern University and M.S. in systems engineering from Johns Hopkins University. He earned his Ph.D. at Cornell University under the direction of Dr. Gregory Falco. As a member of the Aerospace ADVERSARY research group, he investigated resilient space systems with a particular interest in zero-trust architectures and multi-agent systems.",
+  },
+  {
+    name: "Laurence Lai",
+    degree: "B.S. '25",
+    img: laurence,
+    links: {
+      linkedin: "https://www.linkedin.com/in/laurencemlai/",
+      email: "ll758@cornell.edu",
+    },
+    bio: "Laurence Lai earned his B.S. in Electrical and Computer Engineering at Cornell University. At the Aerospace Adversary Lab, his research involved integrating and testing a custom 6DOF omnicopter for autonomous flight control algorithms.",
   },
   {
     name: "Nicolò Boschetti",
@@ -75,6 +83,36 @@ const alumni = [
       email: "mrs425@cornell.edu",
     },
     bio: "Madison Schaaff earned her Master of Engineering in Aerospace Engineering at Cornell University after earning her B.S. in Mechanical Engineering. Her academic work focused on design, manufacturing, and controls with applications to high-performance aerospace systems. Her project experience includes thermal system modeling, manufacturing processes and operations, and structural analysis. Madison’s interests center on advanced manufacturing, defense systems, and next-generation aerospace technologies.",
+  },
+  {
+    name: "Gabrielle Garra",
+    degree: "M.Eng. '26",
+    img: gabrielle,
+    links: {
+      linkedin: "https://www.linkedin.com/in/gabrielle-garra",
+      email: "gmg96@cornell.edu",
+    },
+    bio: "Gabrielle Garra earned her B.S. in Mechanical Engineering at Cornell University and completed an early M.Eng. in Aerospace Engineering, with interests in spacecraft systems and mechanical design. In the Aerospace Adversary Lab, she worked on the design and manufacturing team for a constellation satellite project, contributing to mechanical design, CAD, prototyping, and hardware integration.",
+  },
+  {
+    name: "Aidan Mulvey",
+    degree: "M.Eng. '26",
+    img: aidan,
+    links: {
+      linkedin: "https://www.linkedin.com/in/aidan-mulvey/",
+      email: "ajm486@cornell.edu",
+    },
+    bio: "Aidan Mulvey earned his Master of Engineering in Aerospace Engineering after graduating with a Bachelor of Science in Mechanical Engineering at Cornell University. At the Aerospace ADVERSARY Lab, he worked on modeling and evaluating cybersecurity vulnerabilities in satellite constellations.",
+  },
+  {
+    name: "Verena Gonzalez",
+    degree: "M.Eng. '26",
+    img: verena,
+    links: {
+      linkedin: "https://www.linkedin.com/in/verena-gonzalez/",
+      email: "vfg7@cornell.edu",
+    },
+    bio: "Verena Gonzalez earned her Master in Mechanical & Aerospace Engineering at Cornell University in December 2026, where she also received her Bachelor's in Mechanical Engineering. She brings hands-on experience in assembly, integration, and test engineering for electromechanical systems across the automotive and aerospace industries, along with mechanical design experience on aerospace avionics units. In the Aerospace Adversary Lab, Verena applied rapid prototyping, mechanical design, and hardware integration to develop a satellite constellation testbed.",
   },
 ];
 
@@ -137,6 +175,7 @@ const AlumniCard = ({ person, open, onToggle }) => {
   );
 };
 
+import {
   Card,
   CardHeader,
   CardBody,
@@ -728,182 +767,6 @@ const Team = () => {
               <CardHeader floated={false}>
                 <img
                   className="h-[100%] w-[100%]"
-                  src={gabrielle}
-                  alt="Gabrielle Garra"
-                />
-              </CardHeader>
-              <CardBody className="flex flex-row items-center justify-between">
-                <div>
-                  <Typography variant="h4" color="white" className="mb-2 font-poppins font-normal text-[22px]">
-                    Gabrielle Garra
-                  </Typography>
-                  <Typography
-                    color="white"
-                    className="font-medium flex justify-items-start gap-2 sm:gap-5 text-dimWhite"
-                  >
-                    Early M.Eng. Student
-                    <Tooltip content="LinkedIn">
-                      <Typography
-                        as="a"
-                        href="https://www.linkedin.com/in/gabrielle-garra"
-                        target="_blank"
-                      >
-                        <FontAwesomeIcon icon={faLinkedin} />
-                      </Typography>
-                    </Tooltip>
-                    <Tooltip content="Email">
-                      <Typography
-                        as="a"
-                        href="mailto: gmg96@cornell.edu"
-                        target="_blank"
-                      >
-                        <FontAwesomeIcon icon={faEnvelope} />
-                      </Typography>
-                    </Tooltip>
-                  </Typography>
-                </div>
-                <div>
-                  <Typography
-                    onClick={() => {
-                      setIndex(9);
-                    }}
-                    className="cursor-pointer"
-                  >
-                    {selectedIndex == 9 ? (
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-6 h-6"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M4.5 15.75l7.5-7.5 7.5 7.5"
-                        />
-                      </svg>
-                    ) : (
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-6 h-6"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M19.5 8.25l-7.5 7.5-7.5-7.5"
-                        />
-                      </svg>
-                    )}
-                  </Typography>
-                </div>
-              </CardBody>
-              <div className={selectedIndex == 9 ? "block" : "hidden"}>
-                <CardFooter className="pt-0">
-                  <Typography color="white" className="text-start text-dimWhite">
-                    Gabrielle Garra is a senior Mechanical Engineering student at Cornell University and an early M.Eng. student in Aerospace Engineering with interests in spacecraft systems and mechanical design. In the Aerospace Adversary Lab, she works on the design and manufacturing team for a constellation satellite project, contributing to mechanical design, CAD, prototyping, and hardware integration.
-                  </Typography>
-                </CardFooter>
-              </div>
-            </Card>
-
-            <Card className="sm:w-96 bg-primary/40 border border-white/25" shadow={false}>
-              <CardHeader floated={false}>
-                <img
-                  className="h-[100%] w-[100%]"
-                  src={aidan}
-                  alt="Aidan Mulvey"
-                />
-              </CardHeader>
-              <CardBody className="flex flex-row items-center justify-between">
-                <div>
-                  <Typography variant="h4" color="white" className="mb-2 font-poppins font-normal text-[22px]">
-                    Aidan Mulvey
-                  </Typography>
-                  <Typography
-                    color="white"
-                    className="font-medium flex justify-items-start gap-2 sm:gap-5 text-dimWhite"
-                  >
-                    M.Eng. Candidate
-                    <Tooltip content="LinkedIn">
-                      <Typography
-                        as="a"
-                        href="https://www.linkedin.com/in/aidan-mulvey/"
-                        target="_blank"
-                      >
-                        <FontAwesomeIcon icon={faLinkedin} />
-                      </Typography>
-                    </Tooltip>
-                    <Tooltip content="Email">
-                      <Typography
-                        as="a"
-                        href="mailto: ajm486@cornell.edu"
-                        target="_blank"
-                      >
-                        <FontAwesomeIcon icon={faEnvelope} />
-                      </Typography>
-                    </Tooltip>
-                  </Typography>
-                </div>
-                <div>
-                  <Typography
-                    onClick={() => {
-                      setIndex(10);
-                    }}
-                    className="cursor-pointer"
-                  >
-                    {selectedIndex == 10 ? (
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-6 h-6"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M4.5 15.75l7.5-7.5 7.5 7.5"
-                        />
-                      </svg>
-                    ) : (
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-6 h-6"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M19.5 8.25l-7.5 7.5-7.5-7.5"
-                        />
-                      </svg>
-                    )}
-                  </Typography>
-                </div>
-              </CardBody>
-              <div className={selectedIndex == 10 ? "block" : "hidden"}>
-                <CardFooter className="pt-0">
-                  <Typography color="white" className="text-start text-dimWhite">
-                    Aidan Mulvey is pursuing a Master of Engineering in Aerospace Engineering after graduating with a Bachelor of Science in Mechanical Engineering at Cornell University. At the Aerospace ADVERSARY Lab, he is working on modeling and evaluating cybersecurity vulnerabilities in satellite constellations.
-                  </Typography>
-                </CardFooter>
-              </div>
-            </Card>
-
-            <Card className="sm:w-96 bg-primary/40 border border-white/25" shadow={false}>
-              <CardHeader floated={false}>
-                <img
-                  className="h-[100%] w-[100%]"
                   src={daniel}
                   alt="Daniel Akinwale"
                 />
@@ -995,45 +858,6 @@ const Team = () => {
 
 <div className="grid gap-16 grid-cols-1 sm:grid-cols-3 sm:px-16 px-6 sm:py-16 py-6 justify-center items-start justify-items-center">
   {/* Laurence Lai - Junior */}
-  <Card className="sm:w-96 bg-primary/40 border border-white/25" shadow={false}>
-    <CardHeader floated={false}>
-      <img src={laurence} alt="Laurence Lai" className="h-[100%] w-[100%]" />
-    </CardHeader>
-    <CardBody className="flex flex-row items-center justify-between">
-      <div>
-        <Typography variant="h4" color="white" className="mb-2 font-poppins font-normal text-[22px]">
-          Laurence Lai
-        </Typography>
-        <Typography color="white" className="font-medium flex justify-items-start gap-2 sm:gap-5 text-dimWhite">
-          Undergraduate Student
-          <Tooltip content="LinkedIn">
-            <Typography as="a" href="https://www.linkedin.com/in/laurencemlai/" target="_blank">
-              <FontAwesomeIcon icon={faLinkedin} />
-            </Typography>
-          </Tooltip>
-          <Tooltip content="Email">
-            <Typography as="a" href="mailto:ll758@cornell.edu" target="_blank">
-              <FontAwesomeIcon icon={faEnvelope} />
-            </Typography>
-          </Tooltip>
-        </Typography>
-      </div>
-      <div>
-        <Typography onClick={() => { setIndex(11); }} className="cursor-pointer">
-          {selectedIndex == 11 ? <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6"><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
-          : <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6"><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>}
-        </Typography>
-      </div>
-    </CardBody>
-    <div className={selectedIndex == 11 ? "block" : "hidden"}>
-      <CardFooter className="pt-0">
-        <Typography color="white" className="text-start text-dimWhite">
-          Laurence Lai is an undergraduate junior pursuing a B.S. in Electrical and Computer Engineering at Cornell University. At the Aerospace Adversary Lab, his research experience involves integrating and testing a custom 6DOF omnicopter for autonomous flight control algorithms.
-        </Typography>
-      </CardFooter>
-    </div>
-  </Card>
-
   {/* Jonathan Distler - Sophomore */}
   <Card className="sm:w-96 bg-primary/40 border border-white/25" shadow={false}>
     <CardHeader floated={false}>
@@ -1186,45 +1010,6 @@ const Team = () => {
       <CardFooter className="pt-0">
         <Typography color="white" className="text-start text-dimWhite">
           G. Luke Flores is an undergraduate student pursuing a B.S. in Mechanical Engineering at Cornell University (Class of 2031), with research interests in semiconductor manufacturing and cybersecurity. At the Aerospace ADVERSARY Laboratory, Luke serves as a hardware technician and researcher, with expertise in operating side-channel exploitation and voltage fault injection platforms. His research explores the cyber-physical impacts of electromagnetic attacks on aerospace components. Luke's technical manuscripts on automating semiconductor supply chain security screening with machine learning have been profiled in leading semiconductor industry publications. He has provided technical guidance to the Amazon Web Services (AWS) System-on-a-Chip (SoC) Security Team based on his research.
-        </Typography>
-      </CardFooter>
-    </div>
-  </Card>
-
-  <Card className="sm:w-96 bg-primary/40 border border-white/25" shadow={false}>
-    <CardHeader floated={false}>
-      <img src={jackey} alt="Jackey Kong" className="h-[100%] w-[100%]" />
-    </CardHeader>
-    <CardBody className="flex flex-row items-center justify-between">
-      <div>
-        <Typography variant="h4" color="white" className="mb-2 font-poppins font-normal text-[22px]">
-          Jackey Kong
-        </Typography>
-        <Typography color="white" className="font-medium flex justify-items-start gap-2 sm:gap-5 text-dimWhite">
-          Undergraduate Student
-          <Tooltip content="LinkedIn">
-            <Typography as="a" href="https://www.linkedin.com/in/jackey-kong?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-              <FontAwesomeIcon icon={faLinkedin} />
-            </Typography>
-          </Tooltip>
-          <Tooltip content="Email">
-            <Typography as="a" href="mailto:jk2963@cornell.edu" target="_blank">
-              <FontAwesomeIcon icon={faEnvelope} />
-            </Typography>
-          </Tooltip>
-        </Typography>
-      </div>
-      <div>
-        <Typography onClick={() => { setIndex(16); }} className="cursor-pointer">
-          {selectedIndex == 16 ? <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6"><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
-          : <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6"><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>}
-        </Typography>
-      </div>
-    </CardBody>
-    <div className={selectedIndex == 16 ? "block" : "hidden"}>
-      <CardFooter className="pt-0">
-        <Typography color="white" className="text-start text-dimWhite">
-          Jackey Kong is an undergraduate freshmen pursuing a B.S in Mechanical Engineering with a minor in Aerospace and Business. Prior to attending Cornell, he spent the past 5 years working on aircrafts to earn his Federal Aviation Administration mechanics licenses.
         </Typography>
       </CardFooter>
     </div>
