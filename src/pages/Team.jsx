@@ -7,6 +7,7 @@ import aidanHeadshot from "../assets/aidan-mulvey.jpg";
 import salHeadshot from "../assets/sal-ciminello.jpg";
 import jackeyHeadshot from "../assets/jackey-kong.jpeg";
 import katherineHeadshot from "../assets/katherine-winton.jpg";
+import madisonHeadshot from "../assets/madison-schaaff.jpeg";
 const cameron = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1697328844/100cam_q3bfyt.png"
 const rajiv = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1697330716/rkt34_lhzlwf.png"
 const jackson = "https://res.cloudinary.com/dlxh3nrry/image/upload/v1767897119/jacksonHeadshot_qn0qm9.jpg";
@@ -29,6 +30,113 @@ const nadia = "/team/nadia-scharfstein.jpg";
 const aalaudio = ""
 
 import {
+const alumni = [
+  {
+    name: "Nathaniel Gordon",
+    degree: "PhD '25",
+    img: "https://res.cloudinary.com/djrobin17/image/upload/q_auto:low,f_auto/v1684903709/the-aerospace-adversary/Nathaniel_mg3xfw.png",
+    thesis: "Efficient and Robust Marketplace Platforms for Heterogenous On-Orbit Networks",
+    links: {
+      linkedin: "https://www.linkedin.com/in/nathaniel-gordon/",
+      researchgate: "https://www.researchgate.net/profile/Nathaniel-Gordon-2",
+      email: "ngordon9@jhu.edu",
+    },
+    bio: "Nathaniel G. Gordon received his B.S. in computer engineering and computer science from Northeastern University and M.S. in systems engineering from Johns Hopkins University. He earned his Ph.D. at Cornell University under the direction of Dr. Gregory Falco. As a member of the Aerospace ADVERSARY research group, he investigated resilient space systems with a particular interest in zero-trust architectures and multi-agent systems.",
+  },
+  {
+    name: "Nicolò Boschetti",
+    degree: "PhD '26",
+    img: "https://res.cloudinary.com/dlxh3nrry/image/upload/v1706424728/Boschetti_pic263_div8rv.png",
+    thesis: "Securing Satellite Communications Ecosystems: Heterogeneity and Hybridization of Architectures",
+    links: {
+      linkedin: "https://www.linkedin.com/in/nicolò-boschetti-13b73b143/",
+      researchgate: "https://www.researchgate.net/profile/Nicolo-Boschetti",
+      twitter: "https://twitter.com/iperione_",
+      email: "nbosche1@jhu.edu",
+    },
+    bio: "Nicolò Boschetti earned his Ph.D. in Aerospace Engineering at Cornell University, where he was an assistant researcher at the Aerospace ADVERSARY Lab. He has served as Secretary of the IEEE Standard Association's Space Systems Cybersecurity International Working Group. He received his B.A. in International and Diplomatic Sciences from the University of Bologna and his M.A. in Politics and Economics of Eurasia from the Moscow State Institute of International Relations (MGIMO). His research focused on the security of space systems, space cybersecurity, satellite ground network security, and the Russian space program and policy. He has published papers in several AIAA, IEEE, and IAF conferences and journals.",
+  },
+  {
+    name: "Anurag Koyyada",
+    degree: "J.D. '26",
+    img: "https://res.cloudinary.com/dlxh3nrry/image/upload/v1767897119/AnuragHeadshot_r1ryyc.png",
+    links: {
+      linkedin: "https://www.linkedin.com/in/anu-koy/",
+      email: "ak2542@cornell.edu",
+    },
+    bio: "Anurag Koyyada enjoys designing new technologies and creatively interpreting rules. He earned his J.D. at Cornell Law School, where he was a graduate researcher in the Aerospace ADVERSARY Lab. Anurag was also a Lloyd N. Cutler Fellow in International Law at the Salzburg Seminar and a Reppy Fellow at the Judith Reppy Institute for Peace and Conflict Studies. At the lab, he developed a hybrid space architecture for NATO’s HEIST project and researched the cybersecurity of remote sensing space systems. Anurag has previously worked with the U.S. Department of Defense (DIU/NSIN), Stargate Project (SoftBank), Flock Safety, SynMax, and Chatham House. He did his undergraduate studies at King’s College London and grew up in the San Francisco Bay Area.",
+  },
+  {
+    name: "Madison Schaaff",
+    degree: "M.Eng. '26",
+    img: madisonHeadshot,
+    links: {
+      linkedin: "https://www.linkedin.com/in/madison-schaaff/",
+      email: "mrs425@cornell.edu",
+    },
+    bio: "Madison Schaaff earned her Master of Engineering in Aerospace Engineering at Cornell University after earning her B.S. in Mechanical Engineering. Her academic work focused on design, manufacturing, and controls with applications to high-performance aerospace systems. Her project experience includes thermal system modeling, manufacturing processes and operations, and structural analysis. Madison’s interests center on advanced manufacturing, defense systems, and next-generation aerospace technologies.",
+  },
+];
+
+const AlumniCard = ({ person, open, onToggle }) => {
+  const icons = [
+    ["linkedin", "LinkedIn", faLinkedin],
+    ["researchgate", "ResearchGate", faResearchgate],
+    ["twitter", "Twitter", faTwitter],
+  ];
+  return (
+    <div className="bg-primary/40 border border-white/25 rounded-xl p-4 flex flex-col">
+      <div className="flex gap-4 items-start">
+        <img
+          src={person.img}
+          alt={person.name}
+          className="w-24 h-24 sm:w-28 sm:h-28 rounded-lg object-cover flex-shrink-0"
+        />
+        <div className="flex-1 min-w-0">
+          <h3 className="font-poppins text-white text-[20px] leading-tight">{person.name}</h3>
+          <span className="inline-block mt-1 px-2 py-0.5 rounded-full border border-white/30 text-dimWhite text-[13px] font-poppins">
+            {person.degree}
+          </span>
+          {person.thesis && (
+            <p className="mt-2 text-dimWhite text-[14px] font-poppins leading-snug">
+              <span className="uppercase tracking-wide text-[11px] text-white/60 block">Dissertation</span>
+              <em>{person.thesis}</em>
+            </p>
+          )}
+          <div className="mt-2 flex items-center gap-4 text-dimWhite">
+            {icons.map(([key, label, icon]) =>
+              person.links[key] ? (
+                <Tooltip key={key} content={label}>
+                  <a href={person.links[key]} target="_blank" rel="noreferrer" className="hover:text-white">
+                    <FontAwesomeIcon icon={icon} />
+                  </a>
+                </Tooltip>
+              ) : null
+            )}
+            {person.links.email && (
+              <Tooltip content="Email">
+                <a href={`mailto:${person.links.email}`} className="hover:text-white">
+                  <FontAwesomeIcon icon={faEnvelope} />
+                </a>
+              </Tooltip>
+            )}
+            <button
+              type="button"
+              onClick={onToggle}
+              className="ml-auto text-[13px] font-poppins text-dimWhite hover:text-white"
+            >
+              {open ? "Hide bio ▲" : "Read bio ▼"}
+            </button>
+          </div>
+        </div>
+      </div>
+      {open && (
+        <p className="mt-4 text-dimWhite text-[15px] font-poppins text-start">{person.bio}</p>
+      )}
+    </div>
+  );
+};
+
   Card,
   CardHeader,
   CardBody,
@@ -1205,21 +1313,15 @@ const Team = () => {
             <h2 className="font-poppins font-normal text-white text-[28px] text-center w-full mt-6">
               Alumni
             </h2>
-            <div className="mt-6 text-center">
-              <p className="font-poppins font-normal text-white text-[18px]">
-                Nathaniel Gordon, PhD '25 -{" "}
-                <em>Efficient and Robust Marketplace Platforms for Heterogenous On-Orbit Networks</em>
-              </p>
-              <p className="font-poppins font-normal text-white text-[18px] mt-2">
-                Nicolò Boschetti, PhD '26 -{" "}
-                <em>Securing Satellite Communications Ecosystems: Heterogeneity and Hybridization of Architectures</em>
-              </p>
-              <p className="font-poppins font-normal text-white text-[18px] mt-2">
-                Anurag Koyyada, J.D. '26
-              </p>
-              <p className="font-poppins font-normal text-white text-[18px] mt-2">
-                Madison Schaaff, M.Eng '26
-              </p>
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto items-start">
+              {alumni.map((person, i) => (
+                <AlumniCard
+                  key={person.name}
+                  person={person}
+                  open={selectedIndex === 100 + i}
+                  onToggle={() => setIndex(100 + i)}
+                />
+              ))}
             </div>
           </div>
           <div className="mt-16">
